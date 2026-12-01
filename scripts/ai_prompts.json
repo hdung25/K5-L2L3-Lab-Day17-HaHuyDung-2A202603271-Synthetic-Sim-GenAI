@@ -1,0 +1,133 @@
+{
+ "negative": "cartoon, anime, illustration, painting, 3d render, cgi, drawing, text, watermark, logo, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated, blurry, low quality, aerial view, top-down view, fisheye",
+ "prompts": {
+  "g1_a": {
+   "seed": 1100,
+   "prompt": "dashcam photo, Vietnamese residential street, a child stepping out from behind a parked bus into the road, parked car, daytime, photorealistic, eye level, wide angle"
+  },
+  "g1_b": {
+   "seed": 1200,
+   "prompt": "car dashcam photo, Hanoi residential street, little schoolboy with backpack walking out from behind a parked white bus, motorbikes, overcast afternoon, realistic photo"
+  },
+  "g1_c": {
+   "seed": 1300,
+   "prompt": "dashcam photo, Vietnamese street at a bus stop, a young girl crossing the road in front of a stopped yellow city bus, cars parked, daytime, realistic"
+  },
+  "g1_d": {
+   "seed": 1400,
+   "prompt": "dashcam photo, Vietnamese neighborhood street, kid running into the road from behind a parked minibus, woman on the sidewalk, late afternoon, photorealistic"
+  },
+  "g1_e": {
+   "seed": 1500,
+   "prompt": "dashcam photo, Vietnamese street after school, students in white uniform crossing near a parked bus, cars, daytime, realistic photo"
+  },
+  "g2_a": {
+   "seed": 2100,
+   "prompt": "dashcam photo, Hanoi street at night, heavy rain, pedestrian with umbrella crossing the road, wet road reflections, street lights, photorealistic"
+  },
+  "g2_b": {
+   "seed": 2200,
+   "prompt": "dashcam photo, Vietnamese city street at night in heavy rain, person in raincoat crossing at zebra crossing, city bus, car tail lights, wet asphalt reflections, realistic"
+  },
+  "g2_c": {
+   "seed": 2300,
+   "prompt": "dashcam photo through rainy windshield, Vietnamese street at night, two pedestrians crossing, cars ahead with red tail lights, neon signs reflecting on wet road, realistic"
+  },
+  "g2_d": {
+   "seed": 2400,
+   "prompt": "dashcam photo, Hanoi road at night, rain, pedestrian crossing in front of a bus, taxi in the next lane, puddles, reflections, photorealistic"
+  },
+  "g2_e": {
+   "seed": 2500,
+   "prompt": "dashcam photo, Saigon street at night, heavy rain, woman in poncho crossing the street, motorbike riders in raincoats, cars, headlight glare, realistic"
+  },
+  "g3_a": {
+   "seed": 3100,
+   "prompt": "dashcam photo, narrow Vietnamese alley, parked cars, people walking, motorbikes, daytime, photorealistic"
+  },
+  "g3_b": {
+   "seed": 3200,
+   "prompt": "dashcam photo, narrow street in Hanoi old quarter, parked small cars, pedestrians walking, tube houses, daytime, realistic photo"
+  },
+  "g3_c": {
+   "seed": 3300,
+   "prompt": "dashcam photo, narrow residential alley in Ho Chi Minh City, parked white car and van, people walking, morning light, realistic"
+  },
+  "g3_d": {
+   "seed": 3400,
+   "prompt": "dashcam photo, narrow Vietnamese lane, cars parked on both sides, adults and children walking, shophouses, sunny day, photorealistic"
+  },
+  "g3_e": {
+   "seed": 3500,
+   "prompt": "dashcam photo, small Vietnamese alley street, parked taxi and pickup truck, people walking and riding motorbikes, daytime, realistic"
+  },
+  "g4_a": {
+   "seed": 4100,
+   "prompt": "dashcam photo, Vietnamese road in dense fog, bus and cars ahead, person on roadside, low visibility, photorealistic"
+  },
+  "g4_b": {
+   "seed": 4200,
+   "prompt": "dashcam photo, Vietnamese highway in thick morning fog, coach bus ahead with tail lights, car in next lane, person walking on road shoulder, realistic"
+  },
+  "g4_c": {
+   "seed": 4300,
+   "prompt": "dashcam photo, Vietnamese city street at sunset, strong backlight, sun glare, silhouettes of pedestrians, bus and cars ahead, lens flare, realistic"
+  },
+  "g4_d": {
+   "seed": 4400,
+   "prompt": "dashcam photo, foggy road in northern Vietnam, bus with headlights ahead, parked car, person walking at roadside, realistic photo"
+  },
+  "g4_e": {
+   "seed": 4500,
+   "prompt": "dashcam photo, Hanoi road in dense winter fog, cars ahead, public bus at bus stop, people waiting, low contrast, photorealistic"
+  },
+  "g5_a": {
+   "seed": 5100,
+   "prompt": "dashcam photo, crowded Vietnamese city street at rush hour, buses, cars, pedestrians, many motorbikes, photorealistic"
+  },
+  "g5_b": {
+   "seed": 5200,
+   "prompt": "dashcam photo, Hanoi rush hour traffic jam in the evening, city bus in next lane, cars ahead, pedestrians, motorbikes, realistic"
+  },
+  "g5_c": {
+   "seed": 5300,
+   "prompt": "dashcam photo, Ho Chi Minh City busy intersection at rush hour, buses, taxis, cars, people crossing at zebra crossing, realistic photo"
+  },
+  "g5_d": {
+   "seed": 5400,
+   "prompt": "dashcam photo, crowded Vietnamese street at 6pm, city bus at bus stop with passengers, cars and motorbikes, people on sidewalk, photorealistic"
+  },
+  "g5_e": {
+   "seed": 5500,
+   "prompt": "dashcam photo, busy Vietnamese city street at rush hour, light rain, buses, cars, pedestrians with umbrellas, motorbikes, realistic"
+  },
+  "g1_f": {
+   "seed": 1600,
+   "prompt": "dashcam photo, Vietnamese street, large white bus parked on the right side of the road, a small child walking out from in front of the bus into the street, daytime, realistic photo, eye level"
+  },
+  "g1_g": {
+   "seed": 1700,
+   "prompt": "dashcam photo, yellow school bus parked at the roadside in Vietnam, a little boy crossing the road next to the bus, daytime, realistic photo"
+  },
+  "g1_h": {
+   "seed": 1800,
+   "prompt": "dashcam photo, Vietnamese street, parked city bus at the curb, child running across the road in front of the car, motorbikes, daytime, realistic photo"
+  },
+  "g4_f": {
+   "seed": 4600,
+   "prompt": "dashcam photo, foggy Vietnamese street in the early morning, pedestrian crossing the road in front of the car, bus and cars ahead in the fog, realistic photo"
+  },
+  "g4_g": {
+   "seed": 4700,
+   "prompt": "dashcam photo, Vietnamese street at sunset, strong backlight glare, a man walking across the road, a city bus and cars ahead, realistic photo"
+  },
+  "g5_f": {
+   "seed": 5600,
+   "prompt": "dashcam photo, eye level, Hanoi street at rush hour, a big green city bus driving ahead, cars, many motorbikes, pedestrians on the sidewalk, realistic photo"
+  },
+  "g5_g": {
+   "seed": 5700,
+   "prompt": "dashcam photo, eye level, Vietnamese city traffic at rush hour, two city buses ahead, cars and motorbikes around, people walking, overcast, realistic photo"
+  }
+ }
+}

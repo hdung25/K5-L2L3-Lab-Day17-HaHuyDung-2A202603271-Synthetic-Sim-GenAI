@@ -1,0 +1,493 @@
+{
+ "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+ "vae": "stabilityai/sd-vae-ft-mse",
+ "steps": 30,
+ "cfg": 6.5,
+ "size": [
+  768,
+  432
+ ],
+ "negative": "cartoon, anime, illustration, painting, 3d render, cgi, drawing, text, watermark, logo, deformed, distorted, disfigured, extra limbs, bad anatomy, mutated, blurry, low quality, aerial view, top-down view, fisheye",
+ "images": [
+  {
+   "file": "g1_a_s1100.png",
+   "prompt_id": "g1_a",
+   "seed": 1100
+  },
+  {
+   "file": "g1_a_s1101.png",
+   "prompt_id": "g1_a",
+   "seed": 1101
+  },
+  {
+   "file": "g1_a_s1102.png",
+   "prompt_id": "g1_a",
+   "seed": 1102
+  },
+  {
+   "file": "g1_b_s1200.png",
+   "prompt_id": "g1_b",
+   "seed": 1200
+  },
+  {
+   "file": "g1_b_s1201.png",
+   "prompt_id": "g1_b",
+   "seed": 1201
+  },
+  {
+   "file": "g1_b_s1202.png",
+   "prompt_id": "g1_b",
+   "seed": 1202
+  },
+  {
+   "file": "g1_c_s1300.png",
+   "prompt_id": "g1_c",
+   "seed": 1300
+  },
+  {
+   "file": "g1_c_s1301.png",
+   "prompt_id": "g1_c",
+   "seed": 1301
+  },
+  {
+   "file": "g1_c_s1302.png",
+   "prompt_id": "g1_c",
+   "seed": 1302
+  },
+  {
+   "file": "g1_d_s1400.png",
+   "prompt_id": "g1_d",
+   "seed": 1400
+  },
+  {
+   "file": "g1_d_s1401.png",
+   "prompt_id": "g1_d",
+   "seed": 1401
+  },
+  {
+   "file": "g1_d_s1402.png",
+   "prompt_id": "g1_d",
+   "seed": 1402
+  },
+  {
+   "file": "g1_e_s1500.png",
+   "prompt_id": "g1_e",
+   "seed": 1500
+  },
+  {
+   "file": "g1_e_s1501.png",
+   "prompt_id": "g1_e",
+   "seed": 1501
+  },
+  {
+   "file": "g1_e_s1502.png",
+   "prompt_id": "g1_e",
+   "seed": 1502
+  },
+  {
+   "file": "g2_a_s2100.png",
+   "prompt_id": "g2_a",
+   "seed": 2100
+  },
+  {
+   "file": "g2_a_s2101.png",
+   "prompt_id": "g2_a",
+   "seed": 2101
+  },
+  {
+   "file": "g2_a_s2102.png",
+   "prompt_id": "g2_a",
+   "seed": 2102
+  },
+  {
+   "file": "g2_b_s2200.png",
+   "prompt_id": "g2_b",
+   "seed": 2200
+  },
+  {
+   "file": "g2_b_s2201.png",
+   "prompt_id": "g2_b",
+   "seed": 2201
+  },
+  {
+   "file": "g2_b_s2202.png",
+   "prompt_id": "g2_b",
+   "seed": 2202
+  },
+  {
+   "file": "g2_c_s2300.png",
+   "prompt_id": "g2_c",
+   "seed": 2300
+  },
+  {
+   "file": "g2_c_s2301.png",
+   "prompt_id": "g2_c",
+   "seed": 2301
+  },
+  {
+   "file": "g2_c_s2302.png",
+   "prompt_id": "g2_c",
+   "seed": 2302
+  },
+  {
+   "file": "g2_d_s2400.png",
+   "prompt_id": "g2_d",
+   "seed": 2400
+  },
+  {
+   "file": "g2_d_s2401.png",
+   "prompt_id": "g2_d",
+   "seed": 2401
+  },
+  {
+   "file": "g2_d_s2402.png",
+   "prompt_id": "g2_d",
+   "seed": 2402
+  },
+  {
+   "file": "g2_e_s2500.png",
+   "prompt_id": "g2_e",
+   "seed": 2500
+  },
+  {
+   "file": "g2_e_s2501.png",
+   "prompt_id": "g2_e",
+   "seed": 2501
+  },
+  {
+   "file": "g2_e_s2502.png",
+   "prompt_id": "g2_e",
+   "seed": 2502
+  },
+  {
+   "file": "g3_a_s3100.png",
+   "prompt_id": "g3_a",
+   "seed": 3100
+  },
+  {
+   "file": "g3_a_s3101.png",
+   "prompt_id": "g3_a",
+   "seed": 3101
+  },
+  {
+   "file": "g3_a_s3102.png",
+   "prompt_id": "g3_a",
+   "seed": 3102
+  },
+  {
+   "file": "g3_b_s3200.png",
+   "prompt_id": "g3_b",
+   "seed": 3200
+  },
+  {
+   "file": "g3_b_s3201.png",
+   "prompt_id": "g3_b",
+   "seed": 3201
+  },
+  {
+   "file": "g3_b_s3202.png",
+   "prompt_id": "g3_b",
+   "seed": 3202
+  },
+  {
+   "file": "g3_c_s3300.png",
+   "prompt_id": "g3_c",
+   "seed": 3300
+  },
+  {
+   "file": "g3_c_s3301.png",
+   "prompt_id": "g3_c",
+   "seed": 3301
+  },
+  {
+   "file": "g3_c_s3302.png",
+   "prompt_id": "g3_c",
+   "seed": 3302
+  },
+  {
+   "file": "g3_d_s3400.png",
+   "prompt_id": "g3_d",
+   "seed": 3400
+  },
+  {
+   "file": "g3_d_s3401.png",
+   "prompt_id": "g3_d",
+   "seed": 3401
+  },
+  {
+   "file": "g3_d_s3402.png",
+   "prompt_id": "g3_d",
+   "seed": 3402
+  },
+  {
+   "file": "g3_e_s3500.png",
+   "prompt_id": "g3_e",
+   "seed": 3500
+  },
+  {
+   "file": "g3_e_s3501.png",
+   "prompt_id": "g3_e",
+   "seed": 3501
+  },
+  {
+   "file": "g3_e_s3502.png",
+   "prompt_id": "g3_e",
+   "seed": 3502
+  },
+  {
+   "file": "g4_a_s4100.png",
+   "prompt_id": "g4_a",
+   "seed": 4100
+  },
+  {
+   "file": "g4_a_s4101.png",
+   "prompt_id": "g4_a",
+   "seed": 4101
+  },
+  {
+   "file": "g4_a_s4102.png",
+   "prompt_id": "g4_a",
+   "seed": 4102
+  },
+  {
+   "file": "g4_b_s4200.png",
+   "prompt_id": "g4_b",
+   "seed": 4200
+  },
+  {
+   "file": "g4_b_s4201.png",
+   "prompt_id": "g4_b",
+   "seed": 4201
+  },
+  {
+   "file": "g4_b_s4202.png",
+   "prompt_id": "g4_b",
+   "seed": 4202
+  },
+  {
+   "file": "g4_c_s4300.png",
+   "prompt_id": "g4_c",
+   "seed": 4300
+  },
+  {
+   "file": "g4_c_s4301.png",
+   "prompt_id": "g4_c",
+   "seed": 4301
+  },
+  {
+   "file": "g4_c_s4302.png",
+   "prompt_id": "g4_c",
+   "seed": 4302
+  },
+  {
+   "file": "g4_d_s4400.png",
+   "prompt_id": "g4_d",
+   "seed": 4400
+  },
+  {
+   "file": "g4_d_s4401.png",
+   "prompt_id": "g4_d",
+   "seed": 4401
+  },
+  {
+   "file": "g4_d_s4402.png",
+   "prompt_id": "g4_d",
+   "seed": 4402
+  },
+  {
+   "file": "g4_e_s4500.png",
+   "prompt_id": "g4_e",
+   "seed": 4500
+  },
+  {
+   "file": "g4_e_s4501.png",
+   "prompt_id": "g4_e",
+   "seed": 4501
+  },
+  {
+   "file": "g4_e_s4502.png",
+   "prompt_id": "g4_e",
+   "seed": 4502
+  },
+  {
+   "file": "g5_a_s5100.png",
+   "prompt_id": "g5_a",
+   "seed": 5100
+  },
+  {
+   "file": "g5_a_s5101.png",
+   "prompt_id": "g5_a",
+   "seed": 5101
+  },
+  {
+   "file": "g5_a_s5102.png",
+   "prompt_id": "g5_a",
+   "seed": 5102
+  },
+  {
+   "file": "g5_b_s5200.png",
+   "prompt_id": "g5_b",
+   "seed": 5200
+  },
+  {
+   "file": "g5_b_s5201.png",
+   "prompt_id": "g5_b",
+   "seed": 5201
+  },
+  {
+   "file": "g5_b_s5202.png",
+   "prompt_id": "g5_b",
+   "seed": 5202
+  },
+  {
+   "file": "g5_c_s5300.png",
+   "prompt_id": "g5_c",
+   "seed": 5300
+  },
+  {
+   "file": "g5_c_s5301.png",
+   "prompt_id": "g5_c",
+   "seed": 5301
+  },
+  {
+   "file": "g5_c_s5302.png",
+   "prompt_id": "g5_c",
+   "seed": 5302
+  },
+  {
+   "file": "g5_d_s5400.png",
+   "prompt_id": "g5_d",
+   "seed": 5400
+  },
+  {
+   "file": "g5_d_s5401.png",
+   "prompt_id": "g5_d",
+   "seed": 5401
+  },
+  {
+   "file": "g5_d_s5402.png",
+   "prompt_id": "g5_d",
+   "seed": 5402
+  },
+  {
+   "file": "g5_e_s5500.png",
+   "prompt_id": "g5_e",
+   "seed": 5500
+  },
+  {
+   "file": "g5_e_s5501.png",
+   "prompt_id": "g5_e",
+   "seed": 5501
+  },
+  {
+   "file": "g5_e_s5502.png",
+   "prompt_id": "g5_e",
+   "seed": 5502
+  },
+  {
+   "file": "g1_f_s1600.png",
+   "prompt_id": "g1_f",
+   "seed": 1600
+  },
+  {
+   "file": "g1_f_s1601.png",
+   "prompt_id": "g1_f",
+   "seed": 1601
+  },
+  {
+   "file": "g1_f_s1602.png",
+   "prompt_id": "g1_f",
+   "seed": 1602
+  },
+  {
+   "file": "g1_g_s1700.png",
+   "prompt_id": "g1_g",
+   "seed": 1700
+  },
+  {
+   "file": "g1_g_s1701.png",
+   "prompt_id": "g1_g",
+   "seed": 1701
+  },
+  {
+   "file": "g1_g_s1702.png",
+   "prompt_id": "g1_g",
+   "seed": 1702
+  },
+  {
+   "file": "g1_h_s1800.png",
+   "prompt_id": "g1_h",
+   "seed": 1800
+  },
+  {
+   "file": "g1_h_s1801.png",
+   "prompt_id": "g1_h",
+   "seed": 1801
+  },
+  {
+   "file": "g1_h_s1802.png",
+   "prompt_id": "g1_h",
+   "seed": 1802
+  },
+  {
+   "file": "g4_f_s4600.png",
+   "prompt_id": "g4_f",
+   "seed": 4600
+  },
+  {
+   "file": "g4_f_s4601.png",
+   "prompt_id": "g4_f",
+   "seed": 4601
+  },
+  {
+   "file": "g4_f_s4602.png",
+   "prompt_id": "g4_f",
+   "seed": 4602
+  },
+  {
+   "file": "g4_g_s4700.png",
+   "prompt_id": "g4_g",
+   "seed": 4700
+  },
+  {
+   "file": "g4_g_s4701.png",
+   "prompt_id": "g4_g",
+   "seed": 4701
+  },
+  {
+   "file": "g4_g_s4702.png",
+   "prompt_id": "g4_g",
+   "seed": 4702
+  },
+  {
+   "file": "g5_f_s5600.png",
+   "prompt_id": "g5_f",
+   "seed": 5600
+  },
+  {
+   "file": "g5_f_s5601.png",
+   "prompt_id": "g5_f",
+   "seed": 5601
+  },
+  {
+   "file": "g5_f_s5602.png",
+   "prompt_id": "g5_f",
+   "seed": 5602
+  },
+  {
+   "file": "g5_g_s5700.png",
+   "prompt_id": "g5_g",
+   "seed": 5700
+  },
+  {
+   "file": "g5_g_s5701.png",
+   "prompt_id": "g5_g",
+   "seed": 5701
+  },
+  {
+   "file": "g5_g_s5702.png",
+   "prompt_id": "g5_g",
+   "seed": 5702
+  }
+ ]
+}
