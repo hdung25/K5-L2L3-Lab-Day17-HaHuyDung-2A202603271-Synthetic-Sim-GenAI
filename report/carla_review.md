@@ -364,11 +364,3 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 **Kết luận:** giữ lại khoảng 18–20/30 ảnh dùng được (loại các ảnh lỗi hình học 02, 09, 20, 24 và ảnh trong hầm 08, 22; ảnh 05/12/18 giữ nhưng ghi đúng khoảng cách). Ảnh 07, 21 và 25 nên dùng làm mẫu chuẩn cho lần chạy sau.
 
 ---
-
-## Công cụ và AI đã sử dụng
-
-Phần này ghi lại việc trợ lý AI (Claude Code, model Claude Opus 5.5) đã hỗ trợ tôi trong file này:
-
-- Đọc `labels_carla/objects.json` bằng script Python để thống kê từng ảnh: box, `visibility`, `visible_pixels`, số actor có box `null`, và lọc ra các box dưới ngưỡng (< 20 px, vis < 0.15).
-- Ghép ảnh RGB và ảnh overlay theo cặp (Pillow) rồi xem từng cặp; phóng to vùng nghi vấn (ví dụ khối màu đỏ ở ảnh 05 — xác nhận là kiosk, không phải xe).
-- Soạn nháp nhận xét cho từng ảnh, bảng thống kê và đề xuất tham số; tôi đối chiếu lại với ảnh và chỉnh nội dung cuối cùng.
